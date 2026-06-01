@@ -1,0 +1,12 @@
+streaming_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: trino
+      user: admin
+      method: none           # pas d'auth en local
+      host: trino-coordinator
+      port: 8085
+      database: iceberg      # ton catalog Iceberg
+      schema: gold        # schema par défaut (override par modèle)
+      threads: 1

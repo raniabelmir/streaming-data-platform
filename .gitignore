@@ -1,0 +1,15 @@
+# env
+.env
+
+# airflow
+airflow/logs/
+airflow/plugins/
+airflow/config/airflow.cfg
+
+# dbt generated
+airflow/dbt/streaming_pipeline/target/
+airflow/dbt/streaming_pipeline/dbt_packages/
+airflow/dbt/streaming_pipeline/.user.yml
+
+# python venv
+.venv/

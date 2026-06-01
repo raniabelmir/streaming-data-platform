@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: fact_sales
+    columns:
+      - name: item_id
+        tests: [not_null, unique]
+      - name: customer_id
+        tests: [not_null]
+      - name: order_date
+        tests: [not_null]
+      - name: prix_total
+        tests: [not_null]

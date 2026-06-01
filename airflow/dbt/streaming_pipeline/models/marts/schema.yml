@@ -1,0 +1,20 @@
+version: 2
+models:
+  - name: sales_summary
+    columns:
+      - name: store_name
+        tests: [not_null]
+      - name: total_revenue
+        tests: [not_null]
+
+  - name: customer_lifetime_value
+    columns:
+      - name: customer_id
+        tests: [not_null, unique]
+      - name: lifetime_value
+        tests: [not_null]
+
+  - name: product_performance
+    columns:
+      - name: product_id
+        tests: [not_null, unique]
